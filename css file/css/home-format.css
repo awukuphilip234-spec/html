@@ -1,0 +1,240 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Segoe UI ;
+    font-size: 1.2rem;
+    line-height: 1.2rem;
+}
+
+h4{
+    font-size: 16px;
+    font-weight: 16px;
+    background-color: #c6c6c6;
+    padding: 5px 10px;
+    display: inline-block;
+}
+h2{
+    font-weight: 500;
+    font-size: 2.5rem;
+    color: #d7a83a;
+    padding: 20px 0;
+}
+
+p{
+    padding: 5px 0px 2px;
+    line-height: 1.5rem;
+    font-size: 1rem;
+
+}
+a.cta-btn{
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #bba05b;
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.8s;
+    border-radius: 3px;
+
+}
+
+a.cta-btn:hover{
+    background-color: #5b4e2d;
+}
+
+/*Nav bar formating*/
+#mainNav-cont{
+    width: 100%;
+    height: 70px;
+    padding: 20px 0px;
+    background-color: #fff;
+    position:static;
+    display: flex;
+    justify-content: center;
+}
+
+#nav{
+    width: 70%;
+    height: inherit;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#site-logo{
+    width: 30%;
+    height: 70px;
+}
+
+#slider-container{
+    width: inherit;
+    height: inherit;
+    background-size: 100% 100%;
+    border-radius: 7px;
+    box-shadow: 0px 20px 20px 10px rgba(0, 0, 0, 0.088);
+    animation: animate 20s linear infinite;
+}
+
+@keyframes animate {
+    0%{
+        background-image: url(../images/100\ Beautiful\ Ultra\ HD\ 4K\ Wallpapers\ Pack-47\ \(56\).jpg);
+    }
+
+    20%{
+        background-image: url(../images/100\ Beautiful\ Ultra\ HD\ 4K\ Wallpapers\ Pack-47\ \(57\).jpg);
+    }
+
+    40%{
+        background-image: url(../images/nice\ place.jpg);
+    }
+
+    65%{
+        background-image: url(../images/turkish-hotel.jpg);
+    }
+
+    80%{
+        background-image: url(../images/100\ Beautiful\ Ultra\ HD\ 4K\ Wallpapers\ Pack-47\ \(57\).jpg);
+    }
+
+    100%{
+        background-image: url(../images/100\ Beautiful\ Ultra\ HD\ 4K\ Wallpapers\ Pack-51\ \(78\).jpg);
+    }
+}
+
+#site-logo img{
+    width: 90%;
+    height: 90%;
+}
+
+
+#menu{
+    width: 87%;
+    padding: 4px 0;
+    text-align: center;
+    
+
+}
+
+#menu ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+#menu ul li{
+    position: relative;
+    margin: 0;
+    padding: 10px 15px;
+}
+
+#menu ul li a {
+    text-decoration: none;
+    color: rgb(0,0,0);
+    padding: 10px 15px;
+    display: block;
+    transition: background 0.6s ease;
+}
+
+#menu ul li a:hover {
+    background: #edb020;
+}
+
+/* Dropdown styling*/
+#about-drop,#apart-drop {
+    opacity: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #edb020;
+    min-width: 180px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+}
+
+#about-drop ul li{
+    width: 100%;
+    text-align: center;
+}
+
+#about-drop ul li a {
+padding: 10px;
+color:white ;
+display: block;
+transition: background 0.3s ease;
+}
+
+#about-drop ul li a:hover{
+    background-color: #0c0c0c;
+}
+
+/*show dropdown on hover*/
+#menu ul li:hover #about-drop{
+    opacity:1;
+}
+
+/*page Header*/
+#intro{
+    display: block;
+    width: 100%;
+    height: 85vh;
+    background-color: #edb020;
+}
+
+#know-us{
+    width: 70%;
+    height: auto;
+    padding: 70px 0px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+img{
+    width: 100%;
+}
+
+#ks-text, #ks-image{
+    width: 48%;
+    justify-content: left;
+    padding: 10px 5px;
+    margin: auto;
+}
+
+#ks-text a{
+    margin-top: 30px;
+}
+
+#properties{
+    width: 70%;
+    padding: 100px 0;
+    margin: 0 auto;
+}
+
+#prop-title{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+#prop-units{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#prop-units .p-unit{
+    width: 30%;
+    box-shadow: 1px 0px 50px 5px rgba(0, 0, 0, 0.3);
+    margin-bottom: 50px;
+    transition: box-shadow 0.8s;
+}
+
+#prop-unit .p-unit:hover{
+    box-shadow: 1px 0px 100px 5px rgba(246, 161, 4, 0.3);
+}
